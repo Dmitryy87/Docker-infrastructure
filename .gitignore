@@ -1,0 +1,8 @@
+# Python cache and local environment
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.vscode/
+# Generated evidence
+screenshots/*.png
